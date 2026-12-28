@@ -78,4 +78,10 @@ alapulnak.
 
 ## Licenc
 
-Szabadon használható és módosítható saját célra.
+Az [Apache License 2.0](LICENSE) szerint szabadon használható, módosítható és
+továbbadható.
+
+A CDN-ről betöltött könyvtárak (proj4js, MapLibre GL, shp-write, JSZip) és a
+betűtípusok a saját licencük alatt maradnak, a térképcsempékre az OpenStreetMap
+feltételei érvényesek. Ez egy független eszköz, nem az e-kérelem hivatalos
+része.
