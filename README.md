@@ -1,5 +1,7 @@
 # Egységes kérelem → AgOpen KML konverter
 
+[English](README.en.md) · **Magyar** · [Русский](README.ru.md)
+
 Egyetlen önálló HTML fájl, amely az **e-kérelem / MePAR** térképszolgáltatás
 válaszából kinyeri a parcellahatárokat (EOV koordinátákban), átszámolja azokat
 WGS84-re, és letölthető **KML** vagy **Shapefile** formátumban adja vissza —
